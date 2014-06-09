@@ -2,6 +2,10 @@
 
 The following guide refers to the 2.0 release of the Ensembl REST API. For support please contact [helpdesk or our dev mailing list](http://www.ensembl.org/info/about/contact).
 
+## Migrating between Versions
+
+- [Beta to Gamma (1.0 to 2.0)]()
+
 ## Contents
 
 1. [Writing Your First Client]()
