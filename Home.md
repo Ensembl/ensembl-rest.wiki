@@ -24,7 +24,7 @@ The following guide refers to the 2.0 release of the Ensembl REST API.
 10. Version Migration
   - [1.0 to 2.0](1.0-To-2.0-Migration) (Beta to Gamma)
 
-## Example Clients
+### Example Clients
 
 - [Perl](Example-Perl)
 - [Python](Example-Python)
