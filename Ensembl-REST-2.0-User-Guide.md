@@ -4,7 +4,7 @@ The following guide refers to the 2.0 release of the Ensembl REST API. For suppo
 
 ## Contents
 
-1. [Writing Your First Client]()
+1. [Writing Your First Client](Writing-Your-First-Client-2)
 2. [URL Structure]()
 3. [Parameters]()
 4. [API Versioning]()
