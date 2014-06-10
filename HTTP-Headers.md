@@ -7,7 +7,7 @@ Header|Type|Description|Example
 ------|----|-----------|-------
 `Accept`|MIME Type|The required encoding of the response body. Supported in both GET and POST|`text/x-fasta`
 `Accept-Encoding`|MIME Type|Flag that you can handle a gzipped response body and will decompress it before using it. Very useful to speed up your transfers|`gzip`
-`Content-Type`|MIME Type|When used in a POST it flags the encoding of the request body **only**. In GET it flags the required encoding of the response.
+`Content-Type`|MIME Type|When used in a POST it flags the encoding of the request body **only**. In GET it flags the required encoding of the response.|`application/json`
 
 ## Response Headers
 
