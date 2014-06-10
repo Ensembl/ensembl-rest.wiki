@@ -23,7 +23,7 @@ my $url = $server.$ping_endpoint;
 my $headers = { accept => 'application/json' };
 ```
 
-Here we have set a base server URL to point to the Ensembl REST server and decided we will query the ping endpoint. We have also created an anonymous hash to hold any HTTP headers we want to send to the server. We are going to send one which is the `accept` header with the [JSON mime type](). This tells the server we want `JSON` formatted data back.
+Here we have set a base server URL to point to the Ensembl REST server and decided we will query the ping endpoint. We have also created an anonymous hash to hold any HTTP headers we want to send to the server. We are going to send one which is the `accept` header with the [JSON mime type](Output-formats). This tells the server we want `JSON` formatted data back.
 
 # Writing the Basic Request
 
@@ -67,7 +67,7 @@ if($response_code == 429) {
 die "Cannot do request because of HTTP reason: '${reason}' (${response_code})";
 ```
 
-When we encounter an unsuccessful request we can look at the [HTTP response code]() and see if it is a 429 which means we have been rate limited. If we have been then we need to sleep for the time specified in the `Retry-After` header (this is REST attempting to help you out as much as possible). We then retry after the sleep and increment the number of attempts we have made. Once we exceed 3 attempts then our code will die. All other unsuccessful responses will result in death. You probably don't want this in your own code and should deal with bad requests gracefully.
+When we encounter an unsuccessful request we can look at the [HTTP response code](HTTP-Response-Codes) and see if it is a 429 which means we have been rate limited. If we have been then we need to sleep for the time specified in the `Retry-After` header (this is REST attempting to help you out as much as possible). We then retry after the sleep and increment the number of attempts we have made. Once we exceed 3 attempts then our code will die. All other unsuccessful responses will result in death. You probably don't want this in your own code and should deal with bad requests gracefully.
 
 # Using the response
 
