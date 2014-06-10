@@ -14,7 +14,7 @@ The following guide refers to the 2.0 release of the Ensembl REST API. For suppo
 4. [API Versioning](API-Versioning)
 5. [Output formats](Output-formats)
 6. [HTTP Response Codes](HTTP-Response-Codes)
-7. [HTTP Response Headers](HTTP-Response-Headers)
+7. [HTTP Headers](HTTP-Headers)
 8. [Rate Limits](Rate-Limits)
 9. [Cross Origin Resource Sharing and JSON-P](CORS-And-JSONP)
 10. Version Migration
