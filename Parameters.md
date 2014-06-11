@@ -56,3 +56,9 @@ Type|Can be Required|Description|Example|Example Endpoint
     }
 ]
 ```
+
+## callback
+
+Type|Can be Required|Description|Example|Example Endpoint
+----|--------|------------------|-------|----------------
+`String`|No|Should be specified when using any endpoint and the requested output is in JSON-P. Please see [our section on JSON-P](CORS-and-JSONP) for more information|`randomname`|-
