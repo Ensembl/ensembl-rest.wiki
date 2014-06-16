@@ -4,6 +4,14 @@ A number of parameters are consistent in their definition and usage across multi
 
 # Common Parameters
 
+- [id](#id)
+- [region](#region)
+- [species](#species)
+- [symbol](#symbol)
+- [external_db](#external_db)
+- [object_type](#object_type)
+- [callback](#callback)
+
 ## id
 
 Type|Can be Required|Description|Example|Example Endpoint
@@ -56,6 +64,24 @@ Type|Can be Required|Description|Example|Example Endpoint
     }
 ]
 ```
+
+## symbol
+
+Type|Can be Required|Description|Example|Example Endpoint
+----|--------|------------------|-------|----------------
+`String`|Yes|A linked symbol can be one of 3 items. Firstly they are the names given to Ensembl entities such as a Gene. Secondly they can be synonyms of those names. Thirdly it can be any external reference linked to an entity.|`BRAF`|[xrefs/symbol/:species/:symbol](http://rest.ensembl.org/documentation/info/xref_external)
+
+## external_db
+
+Type|Can be Required|Description|Example|Example Endpoint
+----|--------|------------------|-------|----------------
+`String`|Yes|The same symbol can appear from multiple external resources. Specifying this parameter allows you to restrict the search to a single subset of databases. SQL style wildcards are supported|`HGNC`, `Uniprot%`|[xrefs/symbol/:species/:symbol](http://rest.ensembl.org/documentation/info/xref_external)
+
+## object_type
+
+Type|Can be Required|Description|Example|Example Endpoint
+----|--------|------------------|-------|----------------
+`String`|Yes|When specifying an ambiguous term such as a symbol it can be advantages to limit the search to a single object type.|`Gene`|[lookup/symbol/:species/:symbol](http://rest.ensembl.org/documentation/info/symbol_lookup)
 
 ## callback
 
