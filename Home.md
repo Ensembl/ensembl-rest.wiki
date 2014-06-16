@@ -22,9 +22,9 @@ The following guide refers to the 2.0 release of the Ensembl REST API. For suppo
 
 ### Example Clients
 
-- [Perl](Example-Perl)
-- [Python](Example-Python)
-- [Java](Example-Java)
-- [Ruby](Example-Ruby)
-- [wget](Example-wget)
-- [curl](Example-curl)
+- [Perl](Example-Perl-Client)
+- [Python](Example-Python-Client)
+- [Java](Example-Java-Client)
+- [Ruby](Example-Ruby-Client)
+- [wget](Example-wget-Client)
+- [curl](Example-curl-Client)
