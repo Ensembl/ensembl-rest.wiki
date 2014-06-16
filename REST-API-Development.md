@@ -8,15 +8,16 @@ We provide a Vagrant (easy VirtualBox VM setups) machine spec currently availabl
 
 - Download and install VirtualBox from https://www.virtualbox.org/
 - Download and install Vagrant from http://www.vagrantup.com/
-- Clone the vagrant machines repo using the command
-  - `git clone https://github.com/andrewyatz/vagrant_machines.git`
-- cd vagrant_machines/ensembl/rest
-- start the VM and log into it
-  - `vagrant up`
-  - `vagrant ssh`
-- you can change the version of REST installed by exporting ENSEMBL_VERSION before running vagrant up e.g. `ENSEMBL_VERSION=75 vagrant up`
-- Follow the remaining part of this guide from Running the Server
+- Clone the vagrant machines repo and start it up like so
 
+```bash
+git clone https://github.com/andrewyatz/vagrant_machines.git
+cd vagrant_machines/ensembl/rest
+ENSEMBL_VERSION=75 vagrant up
+vagrant ssh
+```
+
+You can change the version of REST installed by exporting ENSEMBL_VERSION before running `vagrant up`.
 
 # Installing on a Machine
 
@@ -29,9 +30,7 @@ Ensure you have the following binaries available:
 - bash
 - wget/curl
 
-
 ## Expected Directory Structure
-
 
 Your directory structure should look like this after installation:
 ```
@@ -48,12 +47,10 @@ Your directory structure should look like this after installation:
 
 ## Installing Catalyst
 
-
 Information on installing Catalyst can be found at:
 
 - http://wiki.catalystframework.org/wiki/installation (basic)
 - http://wiki.catalystframework.org/wiki/installingcatalyst (advanced)
-  
 
 If you are on Debian/Ubuntu you can find all required packages using (remembering you will probably need a C compiler):
 
@@ -78,9 +75,7 @@ cpanm Catalyst::Runtime Catalyst::Devel
 
 Please remember that the REST API has more dependencies than the ones mentioned here. Please follow the guide carefully to ensure a good installation.
 
-
 ## Installing the Ensembl API
-
 
 A number of guides to installing the Ensembl API are available from:
 
