@@ -19,6 +19,15 @@ The following guide refers to the 2.0 release of the Ensembl REST API. For suppo
 9. [Cross Origin Resource Sharing and JSON-P](CORS-And-JSONP)
 10. Version Migration
   - [1.0 to 2.0](1.0-To-2.0-Migration) (Beta to Gamma)
+11. REST API Development
+
+## Licensing
+
+The Ensembl REST API & associated Ensembl Perl APIs are available under an Apache 2 license. Please consult the [LICENSE](https://raw.githubusercontent.com/Ensembl/ensembl-rest/master/LICENSE) file for more information.
+
+## Citing
+
+If you would like to include a general reference to the Ensembl system in your work, we recommend citing our  most recent Nucleic Acids Review paper. Details of which can be found on [Ensembl's publication page](http://www.ensembl.org/info/about/publications.html).
 
 ### Example Clients
 
