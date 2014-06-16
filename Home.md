@@ -23,11 +23,11 @@ The following guide refers to the 2.0 release of the Ensembl REST API. For suppo
 
 ### Licensing
 
-The Ensembl REST API & associated Ensembl Perl APIs are available under an Apache 2 license. Please consult the [LICENSE](https://raw.githubusercontent.com/Ensembl/ensembl-rest/master/LICENSE) file for more information.
+The Ensembl REST API & associated Ensembl Perl APIs are available under an Apache 2 license. Please consult the [LICENSE](https://raw.githubusercontent.com/Ensembl/ensembl-rest/master/LICENSE) file for more information. Your usage of the data returned by the service is subject to same conditions as laid out on the [Ensembl website](http://www.ensembl.org/info/about/legal/index.html).
 
 ### Citing
 
-If you would like to include a general reference to the Ensembl system in your work, we recommend citing our  most recent Nucleic Acids Review paper. Details of which can be found on [Ensembl's publication page](http://www.ensembl.org/info/about/publications.html).
+To cite your usage of the Ensembl REST API please use our most recent Nucleic Acids Review paper. Details of which can be found on [Ensembl's publication page](http://www.ensembl.org/info/about/publications.html).
 
 ### Example Clients
 
