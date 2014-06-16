@@ -62,7 +62,7 @@ class EnsemblRestClient(object):
         if genes:
             stable_id = genes[0]['id']
             variants = self.perform_rest_action(
-                '/feature/id/{0}'.format(stable_id),
+                '/overlap/id/{0}'.format(stable_id),
                 params={'feature': 'variation'}
             )
             return variants
