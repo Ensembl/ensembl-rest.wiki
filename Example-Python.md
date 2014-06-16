@@ -8,7 +8,7 @@ import json
 import time
 
 class EnsemblRestClient(object):
-    def __init__(self, server='http://beta.rest.ensembl.org', reqs_per_sec=3):
+    def __init__(self, server='http://rest.ensembl.org', reqs_per_sec=15):
         self.server = server
         self.reqs_per_sec = reqs_per_sec
         self.req_count = 0
