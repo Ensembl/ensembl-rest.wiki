@@ -47,7 +47,7 @@ sub get_variants {
     die "No genes found for symbol $symbol";
   }
   my $gene_stable_id = $genes->[0]->{id};
-  my $variants = perform_json_action("/feature/id/${gene_stable_id}", {feature => 'variation'});
+  my $variants = perform_json_action("/overlap/id/${gene_stable_id}", {feature => 'variation'});
   return $variants;
 }
 
@@ -150,7 +150,7 @@ sub get_variants {
     die "No genes found for symbol $symbol";
   }
   my $gene_stable_id = $genes->[0]->{id};
-  my $variants = perform_json_action("/feature/id/${gene_stable_id}", {feature => 'variation'});
+  my $variants = perform_json_action("/overlap/id/${gene_stable_id}", {feature => 'variation'});
   return $variants;
 }
 
