@@ -1,3 +1,8 @@
+***
+# WARNING
+The following guide is being written for the upcoming release of REST. Please continue to refer to the [current user guide](http://beta.rest.ensembl.org/documentation/user_guide) until the new REST API is released.
+***
+
 # Ensembl REST API
 
 Ensembl REST API is a server written in Catalyst to provide language agnostic bindings to Ensembl data.
