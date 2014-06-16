@@ -22,6 +22,8 @@ The following guide refers to the 2.0 release of the Ensembl REST API. For suppo
 
 ### Example Clients
 
+All example clients attempt to find variants overlapping the human Gene BRAF.
+
 - [Perl](Example-Perl-Client)
 - [Python](Example-Python-Client)
 - [Java](Example-Java-Client)
