@@ -19,7 +19,7 @@ import net.minidev.json.parser.*;
  
 public class RestClient {
 
-  public static final String SERVER = "http://beta.rest.ensembl.org";
+  public static final String SERVER = "http://rest.ensembl.org";
   public static final JSONParser PARSER = new JSONParser(JSONParser.MODE_JSON_SIMPLE);
   
   public static int requestCount = 0;
@@ -76,7 +76,7 @@ public class RestClient {
 
   public static String getContent(String endpoint) throws MalformedURLException, IOException, InterruptedException {
     
-    if(requestCount == 3) { // check every 3
+    if(requestCount == 15) { // check every 15
       long currentTime = System.currentTimeMillis();
       long diff = currentTime - lastRequestTime;
       //if less than a second then sleep for the remainder of the second
