@@ -2,6 +2,8 @@
 
 Ensembl REST uses a number of HTTP headers in REST to flag various parts of metadata to the user or to allow the user to influence what the REST API does. Understanding these headers is vital to proper usage of the REST API.
 
+Any header starting with a `X-` is a non-standard header and is used by the REST API to communicate something specific about the service.
+
 ## Request Headers
 Header|Type|Description|Example
 ------|----|-----------|-------
