@@ -25,7 +25,8 @@ In this example we will specify the JSON output format in the four supported way
 ### Content-Type Header
 
 ```bash
-curl -H "Content-Type: application/json" http://rest.ensembl.org/info/ping
+curl -H "Content-Type: application/json" \
+http://rest.ensembl.org/info/ping
 ```
 
 ### Content-Type Parameter
@@ -39,7 +40,8 @@ curl http://rest.ensembl.org/info/ping?content-type=application/json
 Whilst `Accept` is the generally regarded correct way to specify content encoding it is not the default in Ensembl's REST API for `GET` requests only. Web browsers such as Chrome send an `Accept` header along with each request by default which if we always looked at would mean you could not get a different output from the service when querying from within your web browser. A typical web browser `Accept` header looks like `Accept:text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8`. This means we would attempt to serve HTML first, then XHTML, XML and images. Finally `*/*` is the browser telling REST to serve something it believes is appropriate.
 
 ```bash
-curl -H "Accept: application/json" http://rest.ensembl.org/info/ping
+curl -H "Accept: application/json" \
+http://rest.ensembl.org/info/ping
 ```
 
 ### File extension
@@ -55,7 +57,10 @@ curl http://rest.ensembl.org/info/ping.json
 POST requests can respond to the `Accept` and `Content-type` header however `Accept` is the correct way to do this. `Content-type` should be used to refer to the encoding of your request body e.g. `application/json` or `application/x-www-form-urlencoded`. Here we request JSON as our input (using `Content-Type`) and our output (using `Accept`).
 
 ```bash
-curl -H 'Accept: application/json' -H 'Content-type: application/json' -X POST -d '{ "ids" : ["rs116035550", "COSM476" ] }' http://rest.ensembl.org/vep/human/id/
+curl -H 'Accept: application/json' \
+-H 'Content-type: application/json' -X POST \
+-d '{ "ids" : ["rs116035550", "COSM476" ] }' \
+http://rest.ensembl.org/vep/human/id/
 ```
 
 ## Supported MIME Types
