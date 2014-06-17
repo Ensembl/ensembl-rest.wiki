@@ -1,16 +1,46 @@
 ## Types
 
-Ensembl REST supports a number of standard language formats such as JSON but also a number of bioinformatical formats e.g. FASTA. Specifying the value depends heavily on your client and the type of operation you are executing. GET requests support 3 ways of specifying the format. POST only supports one.
+Ensembl REST supports a number of standard language formats such as JSON but also a number of bioinformatical formats e.g. FASTA. Specifying the value depends heavily on your client and the type of operation you are executing. GET requests support 4 ways of specifying the format. POST only supports one. 
 
 - GET
-  - `Accept` or `Content-type` HTTP header
-  - `content-type` HTTP parameter e.g. `/info/ping?content-type=application/json`
-  - File extension e.g. `/info/ping.json`
+  1. `Content-type` HTTP header
+  2. `content-type` HTTP parameter
+  3. `Accept` HTTP in header
+  4. File extension
 - POST
-  - `Accept` HTTP header only
+  1. `Accept` HTTP header
   
 Be aware that some characters such as + can be interpreted incorrectly when given as a parameter rather than a header; instead use the URL encoded version of the character e.g. instead of `+` use `%2B`.
 
+## GET
+
+In this example we will specify the JSON output format in the four supported ways using the ping endpoint:
+
+### Content-Type Header
+
+```bash
+curl -H "Content-Type: application/json" http://rest.ensembl.org/info/ping
+```
+
+### Content-Type Parameter
+
+```bash
+curl http://rest.ensembl.org/info/ping?content-type=application/json
+```
+
+### Accept Header
+
+```bash
+curl -H "Accept: application/json" http://rest.ensembl.org/info/ping
+```
+
+### File extension
+
+```bash
+curl http://rest.ensembl.org/info/ping.json
+```
+
+## POST
 ## Structure of a MIME Type
 
 Mime types are constructed of 2 portions separated by a `/`. The first describes the media type and the second part gives the name of said media with an optional suffix. `text` indicates the content is human readable. `application` indicates a multipurpose file but most likely not for direct human consumption. Names of media can be prefixed with a `x-` stating that the MIME type is not part of the official IANA list of MIME types. Finally the name can have a suffix when a MIME type is actually another format. 
