@@ -44,7 +44,7 @@ curl -H "Accept: application/json" http://rest.ensembl.org/info/ping
 
 ### File extension
 
-GETs allow you to use common file extensions to indicate the required output format. See [later](#Supported-MIME-Types) for more information on the types of file extensions we support.
+GETs allow you to use common file extensions to indicate the required output format. See [later](#supported-mime-types) for more information on the types of file extensions we support.
 
 ```bash
 curl http://rest.ensembl.org/info/ping.json
