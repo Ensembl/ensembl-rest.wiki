@@ -24,7 +24,7 @@ The following guide refers to the 2.0 release of the Ensembl REST API. For suppo
 9. [Cross Origin Resource Sharing and JSON-P](CORS-And-JSONP)
 10. Version Migration
   - [1.0 to 2.0](1.0-To-2.0-Migration) (Beta to Gamma)
-11. [REST API Development](REST-API-Development)
+11. [REST Installation and Development](REST-Installation-and-Development)
 
 ### Licensing
 
