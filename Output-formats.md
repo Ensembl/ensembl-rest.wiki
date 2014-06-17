@@ -30,6 +30,8 @@ curl http://rest.ensembl.org/info/ping?content-type=application/json
 
 ### Accept Header
 
+Whilst `Accept` is the generally regarded correct way to specify content encoding it is not the default in Ensembl's REST API for `GET` requests only. Web browsers such as Chrome send an `Accept` header along with each request by default which if we always looked at would mean you could not get a different output from the service when querying from within your web browser. A typical web browser `Accept` header looks like `Accept:text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8`. This means we would attempt to serve HTML first, then XHTML, XML, images and then the default.
+
 ```bash
 curl -H "Accept: application/json" http://rest.ensembl.org/info/ping
 ```
