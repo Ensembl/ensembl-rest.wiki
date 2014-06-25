@@ -40,6 +40,8 @@ More features will appear over time, but these will not interfere with the exist
 
   * [/assembly/info] renamed to [/info/assembly] to match convention
 
+  * Result 'id' fields are consistently returned in lowercase across all endpoints
+
 ## Retirements:
 
   * MessagePack and Sereal formats were receiving little use and have been retired to decrease maintenance burden
