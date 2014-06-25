@@ -1,6 +1,6 @@
 # Change Log for the Ensembl REST server
 
-# 2.0.0 - 24-06-2014
+# 2.0.0 - 25-06-2014
 
 A transition from beta to a more stable interface for users, better documentation and more functionality.
 More features will appear over time, but these will not interfere with the existing interface wherever possible.
