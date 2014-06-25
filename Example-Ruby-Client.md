@@ -61,7 +61,7 @@ species = 'human'
 symbol  = 'BRAF'
 
 get_variants(species, symbol).each do |variant|
-  puts "#{variant['seq_region_name']}:#{variant['start']}-#{variant['end']}:#{variant['strand']} ==> #{variant['ID']} (#{variant['consequence_type']})"
+  puts "#{variant['seq_region_name']}:#{variant['start']}-#{variant['end']}:#{variant['strand']} ==> #{variant['id']} (#{variant['consequence_type']})"
 end
 
 ```
