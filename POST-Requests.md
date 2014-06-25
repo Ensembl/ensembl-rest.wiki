@@ -26,7 +26,7 @@ http://rest.ensembl.org/vep/human/region
 
 Example for the [/vep/:species/id] endpoint::
 ```bash
-curl -H "content-type:application/json" -H "accept:application/json" \
+curl -H "content-type:application/json" -H "accept:text/javascript" \
 --data '{ "ids" : ["rs116035550", "COSM476" ] }' \
 http://rest.ensembl.org/vep/human/id
 ```
