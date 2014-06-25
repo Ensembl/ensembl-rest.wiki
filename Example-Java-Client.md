@@ -47,8 +47,8 @@ public class RestClient {
       Number start = (Number)variant.get("start");
       Number end = (Number)variant.get("end");
       Number strand = (Number)variant.get("strand");
-      String id = (String)variant.get("ID");
-      String consequence = (String)variant.get("ID");
+      String id = (String)variant.get("id");
+      String consequence = (String)variant.get("id");
       String output = String.format("%s:%d-%d:%d ==> %s (%s)", srName, start, end, strand, id, consequence);
       System.out.println(output);
     }
