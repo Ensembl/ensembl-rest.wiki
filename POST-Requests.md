@@ -9,7 +9,7 @@ The message body consists of a key (ids or variants) depending on the endpoint f
 
 ### How to use POST with the VEP endpoints
 
-Batch your requests by up to one thousand per POST and wait patiently. This is a shared resource, and excessive requests will not increase performance but will impact other users.
+**Batch your requests by up to one thousand per POST** and wait patiently. This is a shared resource, and excessive requests will not increase performance but will impact other users.
 
 VEP options (hgvs, maf_1kg etc.) can be specified as additional keys in the message body as well as URL parameters.
 
@@ -33,7 +33,7 @@ http://rest.ensembl.org/vep/human/id
 
 ### How to use POST with the Archive endpoint
 
-Archive lookups are not as fast as the VEP, please limit your requests to 400 IDs per batch for decent performance and respectful usage.
+Archive lookups are not as fast as the VEP, please **limit your requests to up to 400 IDs per batch** for decent performance and respectful usage.
 
 Example:
 ```bash
