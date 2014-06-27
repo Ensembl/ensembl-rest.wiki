@@ -1,6 +1,6 @@
 # Ensembl REST API
 
-![Ensembl REST API Logo](images/restlogo.png)
+![Ensembl REST API Logo](https://github.com/Ensembl/ensembl-rest/wiki/images/restlogo.png)
 
 Ensembl REST API is a server written in Catalyst to provide language agnostic bindings to Ensembl data.
 
