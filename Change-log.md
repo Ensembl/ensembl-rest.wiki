@@ -1,5 +1,10 @@
 # Change Log for the Ensembl REST server
 
+# 3.0.0 - 08-07-2014
+
+The VEP output has been changed to be more json-compliant and hierarchic.
+Other functionalities from version 2.0 are the same.
+
 # 2.0.0 - 25-06-2014
 
 A transition from beta to a more stable interface for users, better documentation and more functionality.
