@@ -11,6 +11,10 @@ The following guide refers to the 3.0 release of the Ensembl REST API. For suppo
 ### Contents
 
 1. [Writing Your First Client](Writing-Your-First-Client)
+  - [Example Java Client](Example-Java-Client)
+  - Example Perl Client](Example-Perl-Client)
+  - Example Python Client](Example-Python-Client)
+  - Example Ruby Client](Example-Ruby-Client)
 2. [URL Structure](URL-Structure)
 3. [Parameters](Parameters)
 4. [API Versioning](API-Versioning)
