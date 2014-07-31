@@ -5,4 +5,4 @@ The data is a snapshot from release 75 in Ensembl.
 The software will be updated along with our normal release cycle.
 
 The server is available here:
-grch37.rest.ensembl.org
+[GRCh37 REST server](http://grch37.rest.ensembl.org:5000)
