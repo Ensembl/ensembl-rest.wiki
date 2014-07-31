@@ -3,3 +3,6 @@ For those who are still working on GRCh37, we provide a dedicated server for hum
 
 The data is a snapshot from release 75 in Ensembl.
 The software will be updated along with our normal release cycle.
+
+The server is available here:
+grch37.rest.ensembl.org
