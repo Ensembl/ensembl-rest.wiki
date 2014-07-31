@@ -6,7 +6,7 @@ For those who are still working on GRCh37, we provide a dedicated server for hum
 The data is a snapshot from release 75 in Ensembl.
 It contains annotation for human on GRCh37.p13 as well as comparative genomics between human and other species from 75.
 
-## The data
+## The software
 The software has been updated to release 76.
 
 ## The server
