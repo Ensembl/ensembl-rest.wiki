@@ -1,1 +1,0 @@
-[[include:https://github.com/Ensembl/ensembl-rest/blob/master/Changes.md]]
