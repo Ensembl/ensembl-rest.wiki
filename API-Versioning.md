@@ -1,4 +1,4 @@
-## The Types of Version
+## The Types of Versions
 
 Ensembl REST has 3 versions available. Knowing which one is relevant to you is important to knowing what could be wrong with a request or why data you expect isn't being returned.
 
