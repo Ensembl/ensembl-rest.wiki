@@ -1,4 +1,4 @@
-# Ensembl REST APIs
+# Ensembl REST API
 
 ![Ensembl REST API Logo](https://github.com/Ensembl/ensembl-rest/wiki/images/restlogo.png)
 
