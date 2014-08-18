@@ -11,4 +11,4 @@ The software has been updated to release 76.
 
 ## The server
 The server is available here:
-[GRCh37 REST server](http://grch37.rest.ensembl.org:5000)
+[GRCh37 REST server](http://grch37.rest.ensembl.org)
