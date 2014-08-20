@@ -13,11 +13,18 @@ We provide a Vagrant (easy VirtualBox VM setups) machine spec currently availabl
 ```bash
 git clone https://github.com/andrewyatz/vagrant_machines.git
 cd vagrant_machines/ensembl/rest
-ENSEMBL_VERSION=75 vagrant up
+ENSEMBL_VERSION=76 vagrant up
 vagrant ssh
 ```
 
-You can change the version of REST installed by exporting ENSEMBL_VERSION before running `vagrant up`.
+You can change the version of REST installed by exporting ENSEMBL_VERSION before running `vagrant up`. Once SSH'd in you can start-up the server by typing
+
+```bash
+cd src/ensembl-rest
+./script/ensembl_rest_server.pl
+```
+
+To access the now running server go to <http://127.0.0.1:3000> on your local machine. Please be aware that Catalyst will tell you to access the server on <http://0:3000> which is incorrect. The Vagrant installation has automatically bound ports 3000 and 5000 to your local machine and these are only available on the local loopback address `127.0.0.1`.
 
 # Installing on a Machine
 
