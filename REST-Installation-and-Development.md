@@ -2,13 +2,16 @@ This guide is split into a number of sections pertaining to the steps required t
 
 All commands assume a bash environment.
 
-# The Quick Way (VM)
+# The Quicker Way (VM)
 
 We provide a Vagrant (easy VirtualBox VM setups) machine spec currently available from <https://github.com/andrewyatz/vagrant_machines/tree/master/ensembl/rest>. To use this machine you should
 
 - Download and install VirtualBox from <https://www.virtualbox.org/>
 - Download and install Vagrant from <http://www.vagrantup.com/>
-- Clone the vagrant machines repo and start it up like so
+- Clone the vagrant machines repo 
+- Start it up (this will take time as a number of dependencies must be downloaded & compiled on the VM)
+
+The commands are shown below:
 
 ```bash
 git clone https://github.com/andrewyatz/vagrant_machines.git
@@ -17,7 +20,7 @@ ENSEMBL_VERSION=76 vagrant up
 vagrant ssh
 ```
 
-You can change the version of REST installed by exporting ENSEMBL_VERSION before running `vagrant up`. Once SSH'd in you can start-up the server by typing
+You can change the version of REST installed by exporting ENSEMBL_VERSION before running `vagrant up`. Once SSH'd in you can start-up the server by typing:
 
 ```bash
 cd src/ensembl-rest
