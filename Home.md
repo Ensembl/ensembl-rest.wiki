@@ -14,6 +14,7 @@ The following guide refers to the 3.0 release of the Ensembl REST API. For suppo
 ### Contents
 
 1. [Writing Your First Client](Writing-Your-First-Client)
+2. Example Clients (all query for a Gene and look for overlapping variation)
   - [Example Java Client](Example-Java-Client)
   - [Example Perl Client](Example-Perl-Client)
   - [Example Python Client](Example-Python-Client)
