@@ -12,7 +12,7 @@ use Time::HiRes qw/sleep/;
 use JSON qw/decode_json/;
 ```
 
-We have turned on Perl's strict mode (we need to declare variables) and turned on its warnings system. We also imported three modules. `HTTP::Tiny` is our HTTP communication library. `JSON` is a module for converting [JSON](http://wikipedia.com/wiki/JSON) strings into Perl data structures. `Time::HiRes` provides sub-second for time which does not happen with Perl normally.
+We have turned on Perl's strict mode (we need to declare variables) and turned on its warnings system. We also imported three modules. `HTTP::Tiny` is our HTTP communication library. `JSON` is a module for converting [JSON](http://wikipedia.com/wiki/JSON) strings into Perl data structures. `Time::HiRes` provides a sub-second sleep function.
 
 # Producing a URL and Headers
 
