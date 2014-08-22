@@ -2,6 +2,17 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 3.0.1 - 2014/08/22
+
+## New Features:
+
+* An `assembly_name` field has been added to most endpoints, including `[/vep]`, `[/lookup]`, `[/map]`, `[/variation]`
+
+## Bugfixes
+
+* Add line break for sequences
+* Better error handling in plain type
+
 # 3.0.0 - 2014/07/08
 
 ## New Features:
