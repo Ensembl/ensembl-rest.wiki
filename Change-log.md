@@ -2,6 +2,17 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 3.1.0 - 2014/10/02
+
+## New Features:
+
+* New Regulatory endpoint `[/regulatory]` to retrieve data from the regulatory build
+* POST support added for `[/lookup]` endpoints
+* `is_canonical` for Transcripts and `length` for Translations fields added to `[/lookup]` endpoints
+* `taxon_id` field added to `[/homology]` endpoints
+* `Parent` field added to `[/overlap/translation]` endpoints to retrieve corresponding Transcript
+* `version` for stable_id field added to `[/overlap]` endpoints
+
 # 3.0.1 - 2014/08/22
 
 ## New Features:
