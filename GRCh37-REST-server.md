@@ -7,7 +7,7 @@ The data is a snapshot from release 75 in Ensembl.
 It contains annotation for human on GRCh37.p13 as well as comparative genomics between human and other species from 75.
 
 ## The software
-The software has been updated to release 76.
+The software has been updated to release 77.
 
 ## The server
 The server is available here:
