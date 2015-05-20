@@ -2,6 +2,19 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 4.2 - 2015/05/21
+
+## New features
+
+* `[/vep]` now includes new attribute "phenotype_or_disease"
+* `[/variation]` endpoint now has access to additional genotype data for 1000 Genomes phase 3, as well as NextGen cow.
+
+## Bug fixes
+
+* `[/vep]` `[/variation]` endpoints now return populated fields only. No empty elements.
+* `[/ga4gh]` fix for paging of results.
+
+
 # 4.1 - 2015/03/12
 
 ## New features
