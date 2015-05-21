@@ -39,7 +39,11 @@ The Ensembl REST API & associated Ensembl Perl APIs are available under an Apach
 
 ### Citing
 
-To cite your usage of the Ensembl REST API please use our most recent Nucleic Acids Review paper. Details of which can be found on [Ensembl's publication page](http://www.ensembl.org/info/about/publications.html).
+If you use the Ensembl REST API please cite Yates et. al. ([doi:10.1093/bioinformatics/btu613](http://europepmc.org/search/?query=DOI:10.1093/bioinformatics/btu613)).
+
+To cite Ensembl data usage, please use Cunningham et. al. ([doi:10.1093/nar/gku1010](http://europepmc.org/search/?query=DOI:10.1093/nar/gku1010)).
+
+If you use the VEP in your work, please cite McLaren et. al. ([doi:10.1093/bioinformatics/btq330](http://europepmc.org/search/?query=DOI:10.1093/bioinformatics/btq330)).
 
 ### Example Clients
 
