@@ -53,6 +53,7 @@ Your directory structure should look like this after installation:
  \------- ensembl-rest
  \------- ensembl-tools
  \------- ensembl-variation
+ \------- ensembl-io
 ```
 
 ## Installing Catalyst
@@ -97,22 +98,22 @@ Should you already have an Ensembl API for the required release then skip to "In
 
 We will partially work through the second document to install the API.
 
-### Installing BioPerl 1.2.3
+### Installing BioPerl 1.6.9
 
 Use one of the following commands to get BioPerl
 
 ```bash
-wget http://bioperl.org/DIST/old_releases/bioperl-1.2.3.tar.gz
+wget https://github.com/bioperl/bioperl-live/archive/bioperl-release-1-6-9.tar.gz
 ```
 
 ```bash
-curl -o bioperl-1.2.3.tar.gz http://bioperl.org/DIST/old_releases/bioperl-1.2.3.tar.gz
+curl -o bioperl-1.6.9.tar.gz https://github.com/bioperl/bioperl-live/archive/bioperl-release-1-6-9.tar.gz
 ```
 
 Now untar
 
 ```bash
-tar zxvf bioperl-1.2.3.tar.gz
+tar zxvf bioperl-1.6.9.tar.gz
 ```
 
 ###  Installing Ensembl API from Tarball
@@ -122,6 +123,29 @@ We will download the Ensembl API from our stable branch tarball and unpack.
 ```bash
 wget ftp://ftp.ensembl.org/pub/ensembl-api.tar.gz
 tar zxvf ensembl-api.tar.gz
+```
+
+### Installing Tabix
+
+New components of the REST API require the [Tabix](https://github.com/samtools/tabix) library. To do so run the following code.
+
+```bash
+wget https://github.com/samtools/tabix/archive/master.tar.gz
+tar zxf master.tar.gz
+(cd tabix-master && make)
+(cd tabix-master/perl && perl Makefile.PL && make)
+```
+
+In addition add the following lines to your environment:
+
+```
+TABIX_HOME=path/to/tabix
+PERL5LIB=${PERL5LIB}:${TABIX_HOME}/perl/blib/lib:${TABIX_HOME}/perl/blib/arch
+export PERL5LIB
+
+# Setup LD_LIBRARY_PATH
+LD_LIBRARY_PATH=${TABIX_HOME}
+export LD_LIBRARY_PATH
 ```
 
 ## Installing the REST API
@@ -139,13 +163,15 @@ git clone https://github.com/Ensembl/ensembl-rest.git
 Using bash we bring each modules directory onto the library path:
 
 ```bash
-  PERL5LIB=${PWD}/bioperl-1.2.3:${PERL5LIB}
+  PERL5LIB=${PWD}/bioperl-1.6.9:${PERL5LIB}
   PERL5LIB=${PWD}/ensembl/modules:${PERL5LIB}
   PERL5LIB=${PWD}/ensembl-compara/modules:${PERL5LIB}
   PERL5LIB=${PWD}/ensembl-variation/modules:${PERL5LIB}
   PERL5LIB=${PWD}/ensembl-funcgen/modules:${PERL5LIB}
   export PERL5LIB
 ```
+
+*Remember to bring Tabix onto your PERL5LIB as described above*
 
 ### Setting up Catalyst and Ensembl REST using cpanm
 
