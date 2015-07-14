@@ -2,6 +2,22 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 4.3 - 2015/07/15
+
+## New features
+
+* `[/lookup]` now includes version for stable ids
+* UTR features can be retrieved from the `[/lookup]` endpoint when using the expand option
+* `[/overlap]` endpoint now includes gene_id, transcript_id, protein_id, exon_id, havana_gene, havana_transcript and havana_version where available
+* `[/overlap]` endpoint can now retrieve band information
+* is_circular attribute added to the `[/info/assembly]` endpoint
+* minor_allele attribute added to the `[/variation]` endpoint 
+
+## Bug fixes
+
+* the `[/overlap]` endpoint does not include failed variants
+
+
 # 4.2 - 2015/05/21
 
 ## New features
