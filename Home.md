@@ -53,3 +53,4 @@ All example clients attempt to find variants overlapping the human Gene BRAF. Th
 - [Python](Example-Python-Client)
 - [Java](Example-Java-Client)
 - [Ruby](Example-Ruby-Client)
+- [Java with Unirest](Example-Java-Client-with-Unirest)
