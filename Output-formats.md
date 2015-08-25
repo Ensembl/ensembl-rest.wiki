@@ -69,11 +69,11 @@ Format|Content-type|Extension|Notes
 ------|------------|---------|-----
 FASTA|`text/x-fasta`|`.fasta`|Sequence serialisation format. Only supported on the /sequence endpoint.
 GFF3|`text/x-gff3`|`.gff3`|Genomic feature serialisation format. Only supported on the /feature endpoint.
-BED|`text/x-bed`|`.bed`|Browser Extensible Data format as defined by UCSC. Only supported on the /feature endpoint.
+BED|`text/x-bed`|`.bed`|Browser Extensible Data format as defined by UCSC. Only supported on the /overlap endpoint.
 JSON|`application/json`|`.json`|JavaScript compatible generic text based serialisation format. Supported by most programming languages and the recommended consumption format
 JSONP|`text/javascript`|`.jsonp`|Extension of JSON to avoid issues of web browser same origin policy. Commonly used by JavaScript plugins like jQuery.
-Newick (New Hampshire) format|`text/x-nh`|`.nh`|Phylogenetic serialisation format. Used in /genetree end points
+Newick (New Hampshire) format|`text/x-nh`|`.nh`|Phylogenetic serialisation format. Used in /genetree endpoints
 SeqXML|`text/x-seqxml+xml`|`.seqxml`|XML schema used to hold sequence information
-PhyloXML|`text/x-phyloxml+xml`|`.phyloxml`|XML phylogenetic serialisation format. Used in /genetree end points
+PhyloXML|`text/x-phyloxml+xml`|`.phyloxml`|XML phylogenetic serialisation format. Used in /genetree endpoints
 XML|`text/xml`|`.xml`|-
 YAML|`text/x-yaml`|`.yaml`|-
