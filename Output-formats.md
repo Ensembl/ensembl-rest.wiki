@@ -68,7 +68,7 @@ http://rest.ensembl.org/vep/human/id/
 Format|Content-type|Extension|Notes
 ------|------------|---------|-----
 FASTA|`text/x-fasta`|`.fasta`|Sequence serialisation format. Only supported on the /sequence endpoint.
-GFF3|`text/x-gff3`|`.gff3`|Genomic feature serialisation format. Only supported on the /feature endpoint.
+GFF3|`text/x-gff3`|`.gff3`|Genomic feature serialisation format. Only supported on the /overlap endpoint.
 BED|`text/x-bed`|`.bed`|Browser Extensible Data format as defined by UCSC. Only supported on the /overlap endpoint.
 JSON|`application/json`|`.json`|JavaScript compatible generic text based serialisation format. Supported by most programming languages and the recommended consumption format
 JSONP|`text/javascript`|`.jsonp`|Extension of JSON to avoid issues of web browser same origin policy. Commonly used by JavaScript plugins like jQuery.
