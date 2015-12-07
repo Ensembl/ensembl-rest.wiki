@@ -2,6 +2,13 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 4.4 - 2015/12/08
+
+## New features
+
+* `[/sequence/id]` endpoint now allows start and end parameters allowing trimming of returned sequence
+* New Information endpoint `[info/variation/populations]` list of populations for a given species
+
 # 4.3 - 2015/07/15
 
 ## New features
