@@ -148,6 +148,21 @@ LD_LIBRARY_PATH=${TABIX_HOME}
 export LD_LIBRARY_PATH
 ```
 
+### Installing Faidx
+
+The Faidx library is needed to use compressed genome files with the variation endpoints.
+
+```bash
+git clone --branch master --depth 1 https://github.com/Ensembl/faidx_xs.git
+(cd faidx_xs && perl Makefile.PL && make && make install)
+```
+
+Then for your variation endpoint genome file can be compressed like:
+
+```
+bgzip Homo_sapiens.GRCh38.dna.toplevel.bzip.fa
+```
+
 ## Installing the REST API
 
 ### Installing from Git
