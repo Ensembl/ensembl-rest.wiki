@@ -2,6 +2,19 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 4.6 - 2016-07-18
+
+* New eQTL endpoint providing GTEx V6 gene/cis-variant correlations in 44 human tissues. Searchable by both gene and variant.
+* GA4GH endpoints updated to alpha version v0.6.0a4
+* VEP endpoints now have additional RefSeq and "merged" caches available
+
+## Fixes
+
+* Reduced search space in Linkage Disequilibrium (LD) endpoint, to maintain quality of service
+* LD endpoint returns additional data
+* Performance improvements to Compara endpoints
+
+
 # 4.5 - 2016-03-09
 
 * New Regulation endpoint `[/ld/:species/region/]` to compute LD values between all pairs of variants in a defined region
