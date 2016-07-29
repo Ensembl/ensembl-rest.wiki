@@ -174,7 +174,7 @@ sub perform_json_action {
   # Build the URL
   my $url = Mojo::URL->new();
   $url->scheme('http');
-  $url->host('rest.ensembl.org');
+  $url->host($server);
   $url->path($endpoint);
   $url->query($parameters);
   my $url_string = $url->to_string();
