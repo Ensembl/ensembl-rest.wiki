@@ -2,6 +2,11 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 4.7 - 2016-10-03
+
+* VEP dbNSFP data updated to 3.2a
+* New VEP endpoint supporting POST vep/:species/hgvs
+
 # 4.6 - 2016-07-18
 
 * New eQTL endpoint providing GTEx V6 gene/cis-variant correlations in 44 human tissues. Searchable by both gene and variant.
