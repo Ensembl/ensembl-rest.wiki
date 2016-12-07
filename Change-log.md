@@ -2,6 +2,15 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 4.8 - 2016-12-06
+
+* `include_original_region` option added to `[/map]` endpoints
+* Strain information added to `[/info/species]` endpoint, including `hide_strain_info` and `strain_collection` options
+* The new 18-murinae whole-genome Cactus alignment can be retrieved with the `/alignment` endpoint
+* `phenotypes` option added to `[/lookup]` endpoints
+* New `[/phenotype]` endpoints providing phenotype annotation for genomic features
+* A new version of the `[/VEP]` tool
+
 # 4.7 - 2016-10-03
 
 * VEP dbNSFP data updated to 3.2a
