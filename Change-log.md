@@ -16,7 +16,7 @@ Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/I
 
 ## Updated endpoints
 
-* `[/ga4gh]/ endpoints updated to latest version
+* `[/ga4gh]/` endpoints updated to latest version
 * Enable more flags in `[/vep]` endpoints
 * New `attrib` parameter for `[/ld]` endpoints, returns more information about the variation
 * `population_name` is now a required parameter for the `[/ld]` endpoints
