@@ -7,9 +7,9 @@ Ensembl REST API provides language agnostic bindings to Ensembl data.
 - Access it from http://rest.ensembl.org
 - Access our GRCh37 site from http://grch37.rest.ensembl.org ([click here for more info](GRCh37-REST-server))
 
-## Ensembl REST 4.8 User Guide
+## Ensembl REST 5.0 User Guide
 
-The following guide refers to the 4.8 release of the Ensembl REST API. For support please contact [helpdesk or our dev mailing list](http://www.ensembl.org/info/about/contact).
+The following guide refers to the 5.0 release of the Ensembl REST API. For support please contact [helpdesk or our dev mailing list](http://www.ensembl.org/info/about/contact).
 
 ### Contents
 
