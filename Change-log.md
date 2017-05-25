@@ -2,6 +2,21 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 6.0 - 2017-05-30
+
+## New features
+
+* `[ga4gh/beacon/*]` New Global Alliance beacon implementation
+* `[info/variation/consequence_types]` New info endpoint to report all variant consequence types in use by variation endpoints
+
+## Updated endpoints
+* `[phenotype/*]` Phenotype descriptions now emitted in alphabetical order. Also seen in `[variation/:species]`
+* `[variation/:species/:id]` Variation endpoint now optionally returning ontology accessions
+
+## Bugfixes
+* `[overlap/*]` Stop returning errors when there is no variation data for a given request with a variation feature type
+* Updated default server properties for new installations
+
 # 5.0 - 2017-03-28
 
 ## New features
