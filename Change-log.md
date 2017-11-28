@@ -2,6 +2,11 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 6.2 - 2017-12-13
+
+* `[/overlap/id]` Removed feature type chipseq and added peak and other_regulatory as allowed feature types
+* Endpoint examples in R now added
+
 # 6.1 - 2017-08-22
 
 ## New features
