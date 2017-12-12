@@ -7,9 +7,9 @@ Ensembl REST API provides language agnostic bindings to Ensembl data.
 - Access it from http://rest.ensembl.org
 - Access our GRCh37 site from http://grch37.rest.ensembl.org ([click here for more info](GRCh37-REST-server))
 
-## Ensembl REST 6.1 User Guide
+## Ensembl REST 6.2 User Guide
 
-The following guide refers to the 5.0 release of the Ensembl REST API. For support please contact [helpdesk or our dev mailing list](http://www.ensembl.org/info/about/contact).
+The following guide refers to the 6.2 release of the Ensembl REST API. For support please contact [helpdesk or our dev mailing list](http://www.ensembl.org/info/about/contact).
 
 ### Contents
 
@@ -41,7 +41,7 @@ The Ensembl REST API & associated Ensembl Perl APIs are available under an Apach
 
 If you use the Ensembl REST API please cite Yates et. al. ([doi:10.1093/bioinformatics/btu613](http://europepmc.org/search/?query=DOI:10.1093/bioinformatics/btu613)).
 
-To cite Ensembl data usage, please use Cunningham et. al. ([doi:10.1093/nar/gku1010](http://europepmc.org/search/?query=DOI:10.1093/nar/gku1010)).
+To cite Ensembl data usage, please use Zerbino et. al. ([doi.org/10.1093/nar/gkx1098](https://doi.org/10.1093/nar/gkx1098)).
 
 If you use the VEP in your work, please cite McLaren et. al. ([doi:10.1186/s13059-016-0974-4](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0974-4)).
 
