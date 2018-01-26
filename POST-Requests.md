@@ -1,7 +1,7 @@
 ## POST requests
 In the event of processing larger numbers of variants, please switch to using the POST message type encoded in JSON format.
 
-Set your accept header to application/json
+Set your accept header to application/json 
 
 Set your content-type to application/json
 
