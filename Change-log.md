@@ -2,6 +2,10 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 6.3 - 2018-04
+* `[/phenotype/gene/:species/:gene]` New endpoint to return phenotype annotations for a given gene
+* Added ambiguity flag to VEP endpoints
+
 # 6.2 - 2017-12-13
 
 * `[/overlap/id]` Removed feature type chipseq and added peak and other_regulatory as allowed feature types
