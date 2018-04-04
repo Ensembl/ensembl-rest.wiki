@@ -9,7 +9,7 @@ Ensembl REST API provides language agnostic bindings to Ensembl data.
 
 ## Ensembl REST 6.3 User Guide
 
-The following guide refers to the 6.2 release of the Ensembl REST API. For support please contact [helpdesk or our dev mailing list](http://www.ensembl.org/info/about/contact).
+The following guide refers to the 6.3 release of the Ensembl REST API. For support please contact [helpdesk or our dev mailing list](http://www.ensembl.org/info/about/contact).
 
 ### Contents
 
