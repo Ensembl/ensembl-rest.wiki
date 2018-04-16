@@ -2,7 +2,7 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
-# 6.4 - 2018-06
+# 7.0 - 2018-06
 ## New features
 * `[/info/biotypes/groups]` endpoint to retrieve list of available biotype groups
 * `[/info/biotypes/groups/:group/:object_type]` endpoint to retrieve the properties of biotypes within provided group (and object_type)
