@@ -2,6 +2,17 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 8.0 - 2018-09
+* Support for gnomAD data in Variation endpoints
+* Reconciling of allele frequencies from VEP endpoints to match downloadable VEP tool. This is a breaking change, of the abbreviation "maf" being replaced with "af"
+* Phenotype endpoints now report ontology terms of phenotypes
+* Fix in gene tree and alignment endpoints to no longer report a zero on the root nodes
+* Enrichment of family endpoint has changed the output format
+* New genotyping_chips option in variation endpoint
+* New endpoints `[biotypes/name]`, `[biotypes/groups]`. These can be used for example to find all coding biotypes, or to learn more about a particular biotype
+* `[info/variation/population]` REST endpoint to allow retrieval of individual names and any genders for a given population
+* Phenotype endpoints now return MIM ids if possible, optionally Pubmed IDs, review status and submitter names
+
 # 7.0 - 2018-06
 ## New features
 * `[/info/biotypes/groups]` endpoint to retrieve list of available biotype groups
