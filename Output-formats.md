@@ -10,7 +10,7 @@ Ensembl REST supports a number of standard language formats such as JSON but als
 - POST
   1. `Accept` HTTP header
   
-Be aware that some characters such as + can be interpreted incorrectly when given as a parameter rather than a header; instead use the URL encoded version of the character e.g. instead of `+` use `%2B`.
+Be aware that some characters such as + can be interpreted incorrectly when given as a parameter rather than a header; instead use the URL encoded version of the character e.g. instead of `+` use `%2B`. In addition, the header and paramter keywords are case senstive, please note the different cases for `Content-type` and `content-type`.
 
 ## Structure of a MIME Type
 
