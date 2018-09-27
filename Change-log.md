@@ -13,6 +13,7 @@ Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/I
 * New endpoint `[/species/:species/binding_matrix/:binding_matrix_stable_id]` to retrieve binding matrices of a species
 * `[info/variation/population]` REST endpoint to allow retrieval of individual names and any genders for a given population
 * Phenotype endpoints now return MIM ids if possible, optionally Pubmed IDs, review status and submitter names
+* Produce an error if a user tries to request a cds or protein type in the sequence endpoint using an exon id
 
 # 7.0 - 2018-06
 ## New features
