@@ -10,6 +10,7 @@ Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/I
 * Enrichment of family endpoint has changed the output format
 * New genotyping_chips option in variation endpoint
 * New endpoints `[biotypes/name]`, `[biotypes/groups]`. These can be used for example to find all coding biotypes, or to learn more about a particular biotype
+* New endpoint `[/species/:species/binding_matrix/:binding_matrix_stable_id]` to retrieve binding matrices of a species
 * `[info/variation/population]` REST endpoint to allow retrieval of individual names and any genders for a given population
 * Phenotype endpoints now return MIM ids if possible, optionally Pubmed IDs, review status and submitter names
 
