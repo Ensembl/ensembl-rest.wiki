@@ -2,9 +2,13 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
-# 8.1 - 2018-12
+# 9.0 - 2018-12
 ## New features
 * `[/stats]` Display basic server statistics
+
+## Updated endpoints
+* `[/variation/:species/:id?pops=1]` for population allele frequencies with no allele count, the allele_count property is not returned instead of incorrectly returning 0
+* `[/vep/:species]` remove documentation of CSN option due to relevant plug-in having been removed
 
 ## Bugfixes
 * cpanfile now includes Perl modules required to correctly render all error messages
