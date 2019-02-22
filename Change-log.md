@@ -4,7 +4,8 @@ Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/I
 
 # 10.0 - 2019-04
 ## New features
-* `[info]` endpoints now available for vertebrate species
+* `[info/genomes]` endpoints now available for vertebrate species
+* `[info/genomes/division]` endpoint replaces `[info/species]`
 
 ## Updated endpoints
 * `[variant_recoder/]` Also retrieve a SPDI for a given variant identifier, HGVS or SPDI notation.
