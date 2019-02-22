@@ -4,17 +4,17 @@ Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/I
 
 # 10.0 - 2019-04
 ## New features
-# `[info]` endpoints now available for vertebrate species
+* `[info]` endpoints now available for vertebrate species
 
 ## Updated endpoints
-# `[variant_recoder/]` Also retrieve a SPDI for a given variant identifier, HGVS or SPDI notation.
-# `[species/:species/binding_matrix/:binding_matrix_stable_id/]` 'max_element' key has been replaced by 'max_position_sum' in order to fix a scaling issue of the binding matrix widget
-# `[overlap/id/:id]` and `[overlap/region/:species/:region]` Motif features will now contain a list of all the associated Transcription Factor complexes
-# `comparative genomics` endpoints accept any compara database across all divisions (vertebrates, plants, fungi, metazoa, protists, bacteria, pan_homology)
+* `[variant_recoder/]` Also retrieve a SPDI for a given variant identifier, HGVS or SPDI notation.
+* `[species/:species/binding_matrix/:binding_matrix_stable_id/]` 'max_element' key has been replaced by 'max_position_sum' in order to fix a scaling issue of the binding matrix widget
+* `[overlap/id/:id]` and `[overlap/region/:species/:region]` Motif features will now contain a list of all the associated Transcription Factor complexes
+* `comparative genomics` endpoints accept any compara database across all divisions (vertebrates, plants, fungi, metazoa, protists, bacteria, pan_homology)
 
 ## Bugfixes
-# `[alignment/region]` returns undef when none of the display species is found
-# Add missing translation end for variants
+* `[alignment/region]` returns undef when none of the display species is found
+* Add missing translation end for variants
 
 # 9.0 - 2018-12
 ## New features
