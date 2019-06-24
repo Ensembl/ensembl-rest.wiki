@@ -2,6 +2,13 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 11.1 - 2019-09
+## Updated endpoints
+* `[/ga4gh/beacon/query]`: Add support to structural variants with new fields variantType and start (optional in case of sv); changed message error display
+
+## Bugfixes
+* `[/variant_recorder]` documentation updates
+
 # 11.0 - 2019-06
 ## Updated endpoints
 * `[regulatory/species/:species/epigenome]` will return the following fields: `[description, short_name, efo_accession, encode_accession, epirr_accession, full_name,  name, search_terms]`
