@@ -2,6 +2,16 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 11.2 - 2019-12
+## Updated endpoints
+* `[/vep/:species/hgvs/]`: new options: CADD, mane, vcf_string, transcript_version, SpliceRegion, LoF
+* `[/vep/:species/id/]`: new options: CADD, mane, vcf_string, transcript_version, SpliceRegion, LoF
+* `[/vep/:species/region/]`: new options: CADD, mane, vcf_string, transcript_version, SpliceRegion, LoF
+
+## Bugfixes
+* `[/ld/:species/region]`: corrected maximum region size in documentation
+`
+
 # 11.1 - 2019-09
 ## Updated endpoints
 * `[/ga4gh/beacon/query]`: Add support to structural variants with new fields variantType and start (optional in case of sv); changed message error display
