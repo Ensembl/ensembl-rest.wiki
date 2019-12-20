@@ -2,6 +2,13 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 12.0 - 2020-03
+## Updated endpoints
+* `[variation/:species/:id]`: The ancestral_allele field is now reported in each location hash of the mappings array
+
+## New features
+* `[/info/variation/consequence_types]`: Added option to include the consequence ranking for the sequence ontology terms
+
 # 11.2 - 2019-12
 ## Updated endpoints
 * `[/vep/:species/hgvs/]`: new options: CADD, mane, vcf_string, transcript_version, SpliceRegion, LoF
