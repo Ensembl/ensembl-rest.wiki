@@ -2,32 +2,6 @@ This guide is split into a number of sections pertaining to the steps required t
 
 All commands assume a bash environment.
 
-# The Quicker Way (VM)
-
-We provide a Vagrant (easy VirtualBox VM setups) machine spec currently available from <https://github.com/andrewyatz/vagrant_machines/tree/master/ensembl/rest>. To use this machine you should
-
-- Download and install VirtualBox from <https://www.virtualbox.org/>
-- Download and install Vagrant from <http://www.vagrantup.com/>
-- Clone the vagrant machines repo 
-- Start it up (this will take time as a number of dependencies must be downloaded & compiled on the VM)
-
-The commands are shown below:
-
-```bash
-git clone https://github.com/andrewyatz/vagrant_machines.git
-cd vagrant_machines/ensembl/rest
-ENSEMBL_VERSION=76 vagrant up
-vagrant ssh
-```
-
-You can change the version of REST installed by exporting ENSEMBL_VERSION before running `vagrant up`. Once SSH'd in you can start-up the server by typing:
-
-```bash
-cd src/ensembl-rest
-./script/ensembl_rest_server.pl
-```
-
-To access the now running server go to <http://127.0.0.1:3000> on your local machine. Please be aware that Catalyst will tell you to access the server on <http://0:3000> which is incorrect. The Vagrant installation has automatically bound ports 3000 and 5000 to your local machine and these are only available on the local loopback address `127.0.0.1`.
 
 # Installing on a Machine
 
