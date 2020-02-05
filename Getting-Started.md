@@ -319,7 +319,7 @@ At a high level, you:
 
 * Decode responses
 
-**First step**: Make sure you understand how to [meet language dependencies](Scripting:-language-dependencies), [set request variables](Scripting:-request-variables), [handle errors](Scripting:-error-handling) and [decode responses](Scripting:-decode-responses) in either Python, Perl, or R.
+**First step**: Make sure you understand how to [meet language dependencies](Scripting:-Language-Dependencies), [set request variables](Scripting:-Request-Variables), [handle errors](Scripting:-Handle-Errors) and [decode responses](Scripting:-Decode-Responses) in either Python, Perl, or R.
 
 **Moving on**: Assuming that you understand the basics of dependencies, request variables, error handling and response decoding, you can use the following "helper functions" at the start of each script to make things more efficient:
 
