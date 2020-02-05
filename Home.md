@@ -13,25 +13,26 @@ The following guide refers to the 12.0 release of the Ensembl REST API. For supp
 
 ### Contents
 
-1. [Writing Your First Client](Writing-Your-First-Client)
-2. Example Clients (all query for a Gene and look for overlapping variation)
+1. [Getting Started](Getting-Started)
+2. [Writing Your First Client](Writing-Your-First-Client)
+3. Example Clients (all query for a Gene and look for overlapping variation)
   - [Example Java Client](Example-Java-Client)
   - [Example Perl Client](Example-Perl-Client)
   - [Example Python Client](Example-Python-Client)
   - [Example Ruby Client](Example-Ruby-Client)
-2. [URL Structure](URL-Structure)
-3. [Parameters](Parameters)
-4. [API Versioning](API-Versioning)
-5. [Output formats](Output-formats)
-6. [HTTP Response Codes](HTTP-Response-Codes)
-7. [HTTP Headers](HTTP-Headers)
-8. [Rate Limits](Rate-Limits)
-9. [Cross Origin Resource Sharing and JSON-P](CORS-And-JSONP)
-10. [POST Requests (VEP & Archive)](POST-Requests)
-11. Version Migration
+4. [URL Structure](URL-Structure)
+5. [Parameters](Parameters)
+6. [API Versioning](API-Versioning)
+7. [Output formats](Output-formats)
+8. [HTTP Response Codes](HTTP-Response-Codes)
+9. [HTTP Headers](HTTP-Headers)
+10. [Rate Limits](Rate-Limits)
+11. [Cross Origin Resource Sharing and JSON-P](CORS-And-JSONP)
+12. [POST Requests (VEP & Archive)](POST-Requests)
+13. Version Migration
   - [1.0 to 2.0](1.0-To-2.0-Migration)
   - [1.0 to 3.0](1.0-To-3.0-Migration) (Beta to Gamma)
-12. [REST Installation and Development](REST-Installation-and-Development)
+14. [REST Installation and Development](REST-Installation-and-Development)
 
 ### Licensing
 
