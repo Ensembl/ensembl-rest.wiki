@@ -271,7 +271,7 @@ $ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1'
 
 Continuing with the simple `GET lookup/id/:id` example, first take a look at the [API reference documentation](https://rest.ensembl.org/documentation/info/lookup) for this operation:
 
-![API reference doc example 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/ref_api_doc_example_11.png)
+![API reference doc example 1](https://github.com/Ensembl/ensembl-rest/wiki/images/ref_api_doc_example_11.png)
 
 In this example, you need to supply the following parameters:
 
@@ -290,7 +290,7 @@ Here is the cURL request as you would type it in -- all on one line:
 $ curl 'https://rest.ensembl.org/lookup/id/ENSG00000165029?expand=1' -H 'Content-type:application/json'
 
 ``` 
-![Sample cURL Request 1](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/curl_example_11.png)
+![Sample cURL Request 1](https://github.com/Ensembl/ensembl-rest/wiki/images/curl_example_11.png)
 
 #### POST Example with MESSAGE Parameters ####
 
@@ -298,7 +298,7 @@ Now consider the `POST vep/:species/id` endpoint. This operation fetches variant
 
 Take a look at the [reference API doc](https://rest.ensembl.org/documentation/info/vep_id_post) for the `POST vep/:species/id` endpoint:
 
-![API reference doc for VEP example](https://github.com/EnsemblGSOC/GSOD-REST-lmichaels/blob/master/vep_4.png)
+![API reference doc for VEP example](https://github.com/Ensembl/ensembl-rest/wiki/images/vep_4.png)
 
 * **REQUIRED** parameter: As you can see, the cURL example shows that you need to pass in the REQUIRED `:species` parameter of `human`.
 
