@@ -5,6 +5,7 @@ Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/I
 # 12.0 - 2020-03
 ## Updated endpoints
 * `[variation/:species/:id]`: The ancestral_allele field is now reported in each location hash of the mappings array
+* `[/vep]`: Added the flags `--shift_3prime` and `--shift_genomic` to allow for the 3' shifting of insertions and deletions in repetitive regions before consequence calculation
 
 ## New features
 * `[/info/variation/consequence_types]`: Added option to include the consequence ranking for the sequence ontology terms
