@@ -5,9 +5,6 @@ Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/I
 # 13.0 - 2020-04
 ## Updated endpoints
 * `[/vep/*]` VEP endpoints updated to contain transcription_factors key for motif_feature_consequences
-* `[/vep/:species/hgvs/]` New plugin option added: SpliceAI
-* `[/vep/:species/id/]` New plugin option added: SpliceAI
-* `[/vep/:species/region/]` New plugin option added: SpliceAI
 * `[/phenotype/gene/:species/:gene]` New options added: trait, tumour, non_specified
 * `[/phenotype/region/:species/:gene]` New options added: trait, tumour, non_specified
 * `[/alignment/region/:species/:region]` Method 'EPO_LOW_COVERAGE' replaced by 'EPO_EXTENDED'
@@ -16,6 +13,9 @@ Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/I
 ## Updated endpoints
 * `[variation/:species/:id]`: The ancestral_allele field is now reported in each location hash of the mappings array
 * `[/vep]`: Added the flags `--shift_3prime` and `--shift_genomic` to allow for the 3' shifting of insertions and deletions in repetitive regions before consequence calculation
+* `[/vep/:species/hgvs/]` New plugin option added: SpliceAI
+* `[/vep/:species/id/]` New plugin option added: SpliceAI
+* `[/vep/:species/region/]` New plugin option added: SpliceAI
 
 ## New features
 * `[/info/variation/consequence_types]`: Added option to include the consequence ranking for the sequence ontology terms
