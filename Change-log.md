@@ -2,6 +2,13 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+
+# 14.0 - 2020-09
+## Updated endpoints
+* `[/vep/*]` VEP endpoints updated to contain transcription_factors key for motif_feature_consequences
+* `[/phenotype/gene/:species/:gene]` New options added: trait, tumour, non_specified
+* `[/phenotype/region/:species/:gene]` New options added: trait, tumour, non_specified
+
 # 13.0 - 2020-08
 ## Updated endpoints
 * `[/vep/*]` VEP endpoints updated to contain transcription_factors key for motif_feature_consequences
