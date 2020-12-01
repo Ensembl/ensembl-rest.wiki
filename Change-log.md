@@ -2,6 +2,12 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 13.1 - 2020-12
+## Updated endpoints
+* `[/vep/:species/hgvs/]` new plugin option added: DisGeNet
+* `[/vep/:species/id/]` new plugin option added: DisGeNet
+* `[/vep/:species/region/]` new plugin option added: DisGeNet
+
 # 13.0 - 2020-08
 ## Updated endpoints
 * `[/vep/*]` VEP endpoints updated to contain transcription_factors key for motif_feature_consequences
