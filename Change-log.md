@@ -2,6 +2,13 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 14.0 - 2021-02
+## Updated endpoints
+* `[/vep/:species/hgvs/]` new plugin option added: Mastermind
+* `[/vep/:species/id/]` new plugin option added: Mastermind
+* `[/vep/:species/region/]` new plugin option added: Mastermind
+* `[variant_recorder/:species/:id]` Identifiers are now reported separately for each alternative allele of the input variant
+
 # 13.1 - 2020-12
 ## Updated endpoints
 * `[/vep/:species/hgvs/]` new plugin option added: DisGeNet
