@@ -2,6 +2,10 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 14.1 - 2021-03
+## Updated endpoints
+* `[info/assembly/:species]` "base_pairs" removed from response. Use "golden_path" instead.
+
 # 14.0 - 2021-02
 ## Updated endpoints
 * `[/vep/:species/hgvs/]` new plugin option added: Mastermind
