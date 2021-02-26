@@ -5,6 +5,9 @@ Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/I
 # 14.1 - 2021-03
 ## Updated endpoints
 * `[info/assembly/:species]` "base_pairs" removed from response. Use "golden_path" instead.
+* `[/vep/:species/hgvs/]` SpliceAI and DisGeNET options return data in key-value pair structures rather than concatenated strings of results
+* `[/vep/:species/id/]` SpliceAI and DisGeNET options return data in key-value pair structures rather than concatenated strings of results
+* `[/vep/:species/region/]` SpliceAI and DisGeNET options return data in key-value pair structures rather than concatenated strings of results
 
 # 14.0 - 2021-02
 ## Updated endpoints
