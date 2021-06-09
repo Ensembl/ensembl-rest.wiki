@@ -2,6 +2,18 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 15.0 - 2021-06
+## Updated endpoints
+* `[variant_recoder/:species/:id]` Has the option to return VCF and variation synonyms
+* `[/lookup]` and `[/overlap]` Added the canonical_transcript attribute to gene object, to provide the stable ID of the canonical transcript for that gene
+* `[/lookup]` Added MANE object. Available only with the expand=1 and mane=1 option
+* `[/overlap]` Added MANE object. Available with the feature=mane option
+* `[eqtl/]` eQTL endpoints have been removed and replaced by the new eQTL catalogue API at https://www.ebi.ac.uk/eqtl/
+
+## Bugfixes
+* `[/overlap]` Added is_canonical attribute for transcript feature, for consistency with the lookup endpoint
+* `[/lookup]` Added version attribute for translation feature in full format (already available in condensed format)
+
 # 14.1 - 2021-03
 ## Updated endpoints
 * `[info/assembly/:species]` "base_pairs" removed from response. Use "golden_path" instead.
