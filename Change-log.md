@@ -4,9 +4,9 @@ Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/I
 
 # 15.1 - 2021-10
 ## Updated endpoints
-* `[vep/:species/hgvs/:hgvs_notation]` new plugin option added: to select SpliceAI annotation scores from Ensembl MANE transcripts (SNV only)
-* `[vep/:species/id/:id]` new plugin option added: to select SpliceAI annotation scores from Ensembl MANE transcripts (SNV only)
-* `[vep/:species/region/:region/:allele/]` new plugin option added: to select SpliceAI annotation scores from Ensembl MANE transcripts (SNV only)
+* `[vep/:species/hgvs/:hgvs_notation]` New plugin option added to select SpliceAI annotation scores from Ensembl MANE transcripts (SNV only)
+* `[vep/:species/id/:id]` New plugin option added to select SpliceAI annotation scores from Ensembl MANE transcripts (SNV only)
+* `[vep/:species/region/:region/:allele/]` New plugin option added to select SpliceAI annotation scores from Ensembl MANE transcripts (SNV only)
 
 # 15.0 - 2021-06
 ## Updated endpoints
