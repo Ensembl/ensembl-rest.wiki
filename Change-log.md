@@ -2,6 +2,12 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 15.2 - 2022-02
+## Updated endpoints
+* `[/vep/:species/hgvs/]` New plugin options added: UTRannotator and IntAct. Plugin option available: AncestralAllele
+* `[/vep/:species/id/]` New plugin options added: UTRannotator and IntAct. Plugin option available: AncestralAllele
+* `[/vep/:species/region/]` New plugin options added: UTRannotator and IntAct. Plugin option available: AncestralAllele
+
 # 15.1 - 2021-10
 ## Updated endpoints
 * `[vep/:species/hgvs/:hgvs_notation]` New plugin option added to select SpliceAI annotation scores from Ensembl MANE transcripts (SNV only)
