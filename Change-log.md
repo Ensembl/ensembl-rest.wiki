@@ -2,6 +2,10 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 15.3 - 2022-06
+## Updated endpoints
+* `[/overlap]` and `[/overlap/region]` Removed all references to peak type value for the Feature parameter
+
 # 15.2 - 2022-02
 ## Updated endpoints
 * `[/vep/:species/hgvs/]` New plugin options added: IntAct, EVE, and GO. Plugin option available: AncestralAllele
