@@ -2,9 +2,13 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
-# 15.3 - 2022-06
+# 15.3 - 2022-09
 ## Updated endpoints
 * `[/overlap]` and `[/overlap/region]` Removed all references to peak type value for the Feature parameter
+* `[/vep/:species/hgvs/]` New plugin option added: mutfunc. Plugin option removed: SpliceRegion
+* `[/vep/:species/id/]` New plugin option added: mutfunc. Plugin option removed: SpliceRegion
+* `[/vep/:species/region/]` New plugin option added: mutfunc. Plugin option removed: SpliceRegion
+* `[/family]` Deprecated and removed the gene family endpoint
 
 # 15.2 - 2022-02
 ## Updated endpoints
