@@ -2,6 +2,14 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 15.4 - 2022-09
+## Updated endpoints
+* `[/ga4gh/beacon]` Added the dataset dbSNP
+* `[/ga4gh/beacon/query]` Fix bug: the response includes the dataset dbSNP if the query includes the dataset response
+* `[/vep/:species/hgvs/]` new plugin option added: NMD
+* `[/vep/:species/id/]` new plugin option added: NMD
+* `[/vep/:species/region/]` new plugin option added: NMD
+
 # 15.3 - 2022-09
 ## Updated endpoints
 * `[/overlap]` and `[/overlap/region]` Removed all references to peak type value for the Feature parameter
