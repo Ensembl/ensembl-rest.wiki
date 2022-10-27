@@ -2,6 +2,12 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 15.5 - 2022-10
+## Updated endpoints
+* `[/vep/:species/hgvs/]` new plugin option added: UTRAnnotator
+* `[/vep/:species/id/]` new plugin option added: UTRAnnotator
+* `[/vep/:species/region/]` new plugin option added: UTRAnnotator
+
 # 15.4 - 2022-09
 ## Updated endpoints
 * `[/ga4gh/beacon]` Added the dataset dbSNP
