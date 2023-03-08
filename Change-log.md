@@ -2,6 +2,21 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 15.6 - 2023-03
+## Updated endpoints
+* `[/cafe/genetree/member/id/:id]` is deprecated and replaced by `[/cafe/genetree/member/id/:species/:id]`
+* `[/genetree/member/id/:id]` is deprecated and replaced by `[/genetree/member/id/:species/:id]`
+* `[/homology/id/:id]` is deprecated and replaced by `[/homology/id/:species/:id]`
+* `[/vep]` Mention `ALL` keyword in documentation of dbNSFP plugin for VEP
+* `[/vep]` Added Geno2MP plugin
+* `[/vep]` Documented use of transcript_match option for dbNSFP plugin
+* `[/ga4gh/beacon]` Upgraded Beacon to version 2
+* `[/ga4gh/beacon/query]` Implement the Beacon response following specifications for version 2
+* `[/vep]` Documented all valid flags in VEP REST
+* `[/variant_recoder]` Documented all valid flags in VR REST
+* `[/vep]` Allow to output the GA4GH Variation Representation Specification (VRS) standard
+* `[/variant_recoder`] Allow to output the GA4GH Variation Representation Specification (VRS) standard
+
 # 15.5 - 2022-10
 ## Updated endpoints
 * `[/vep/:species/hgvs/]` new plugin option added: UTRAnnotator
