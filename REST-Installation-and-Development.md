@@ -9,7 +9,7 @@ All commands assume a bash environment.
 
 Ensure you have the following binaries available:
 
-- Perl v5.14 upwards
+- Perl v5.26.2 upwards
 - Git
 - bash
 - wget/curl
@@ -22,20 +22,16 @@ Your directory structure should look like this after installation:
  \------- bioperl-1.6.924
  \------- ensembl
  \------- ensembl-compara
- \------- ensembl-external
  \------- ensembl-funcgen
- \------- ensembl-rest
- \------- ensembl-tools
- \------- ensembl-variation
+ \------- ensembl-git-tools
  \------- ensembl-io
+ \------- ensembl-metadata
+ \------- ensembl-rest
+ \------- ensembl-taxonomy
+ \------- ensembl-variation
 ```
 
 ## Installing Catalyst
-
-Information on installing Catalyst can be found at:
-
-- <http://wiki.catalystframework.org/wiki/installation> (basic)
-- <http://wiki.catalystframework.org/wiki/installingcatalyst> (advanced)
 
 If you are on Debian/Ubuntu you can find all required packages using (remembering you will probably need a C compiler):
 
@@ -152,11 +148,12 @@ git clone https://github.com/Ensembl/ensembl-rest.git
 Using bash we bring each modules directory onto the library path:
 
 ```bash
-  PERL5LIB=${PWD}/bioperl-1.6.924:${PERL5LIB}
-  PERL5LIB=${PWD}/ensembl/modules:${PERL5LIB}
-  PERL5LIB=${PWD}/ensembl-compara/modules:${PERL5LIB}
-  PERL5LIB=${PWD}/ensembl-variation/modules:${PERL5LIB}
-  PERL5LIB=${PWD}/ensembl-funcgen/modules:${PERL5LIB}
+  ENSEMBL_ROOT_DIR=path/to/ensembl/dir
+  PERL5LIB=${ENSEMBL_ROOT_DIR}/bioperl-1.6.924:${PERL5LIB}
+  PERL5LIB=${ENSEMBL_ROOT_DIR}/ensembl/modules:${PERL5LIB}
+  PERL5LIB=${ENSEMBL_ROOT_DIR}/ensembl-compara/modules:${PERL5LIB}
+  PERL5LIB=${ENSEMBL_ROOT_DIR}/ensembl-variation/modules:${PERL5LIB}
+  PERL5LIB=${ENSEMBL_ROOT_DIR}/ensembl-funcgen/modules:${PERL5LIB}
   export PERL5LIB
 ```
 
@@ -434,7 +431,6 @@ More information is available from <https://metacpan.org/module/Catalyst::Plugin
 
 You can see these websites for more Catalyst information:
 
-- <http://www.catalystframework.org/>
 - <https://metacpan.org/module/Catalyst>
 - <https://metacpan.org/module/Catalyst::Manual::Intro>
 
