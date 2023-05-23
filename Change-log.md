@@ -2,11 +2,12 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 15.7 - 2023-05
+## Updated endpoints
+* `[/vep]` Documented MaveDB plugin
+
 # 15.6 - 2023-03
 ## Updated endpoints
-* `[/cafe/genetree/member/id/:id]` is deprecated and replaced by `[/cafe/genetree/member/id/:species/:id]`
-* `[/genetree/member/id/:id]` is deprecated and replaced by `[/genetree/member/id/:species/:id]`
-* `[/homology/id/:id]` is deprecated and replaced by `[/homology/id/:species/:id]`
 * `[/vep]` Mention `ALL` keyword in documentation of dbNSFP plugin for VEP
 * `[/vep]` Added Geno2MP plugin
 * `[/vep]` Documented use of transcript_match option for dbNSFP plugin
