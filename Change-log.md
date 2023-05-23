@@ -2,12 +2,10 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
-# 15.7 - 2023-05
+
+# 15.6 - 2023-05
 ## Updated endpoints
 * `[/vep]` Documented MaveDB plugin
-
-# 15.6 - 2023-03
-## Updated endpoints
 * `[/vep]` Mention `ALL` keyword in documentation of dbNSFP plugin for VEP
 * `[/vep]` Added Geno2MP plugin
 * `[/vep]` Documented use of transcript_match option for dbNSFP plugin
