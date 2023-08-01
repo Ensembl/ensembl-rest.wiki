@@ -2,6 +2,15 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 15.7 - 2023-08
+## Updated endpoints
+* `[/cafe/genetree/member/id/:id]` is deprecated and replaced by `[/cafe/genetree/member/id/:species/:id]`
+* `[/genetree/member/id/:id]` is deprecated and replaced by `[/genetree/member/id/:species/:id]`
+* `[/homology/id/:id]` is deprecated and replaced by `[/homology/id/:species/:id]`
+* `[/vep]` Documented OpenTargets plugin
+* `[/vep]` Documented MaveDB plugin
+* `[/ga4gh/beacon/query]` Return VEP data in Beacon output
+* `[/lookup/]` Added length attribute for transcript feature
 
 # 15.6 - 2023-05
 ## Updated endpoints
