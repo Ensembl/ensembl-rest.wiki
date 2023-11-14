@@ -2,6 +2,13 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 15.8 - 2023-11
+## Update endpoints
+* `[/variation/:species/id]` Return structural variants by their ID
+* `[/variation/:species]` Return structural variants by their ID
+* `[/vep/:species/id]` Return structural variants by their ID
+* `[/vep/:species]` Return structural variants by their ID
+
 # 15.7 - 2023-10
 ## Updated endpoints
 * `[/cafe/genetree/member/id/:id]` is deprecated and replaced by `[/cafe/genetree/member/id/:species/:id]`
