@@ -2,12 +2,25 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
-# 15.8 - 2023-11
-## Update endpoints
+# 15.8 - 2024-05
+## Updated endpoints
 * `[/variation/:species/id]` Return structural variants by their ID
 * `[/variation/:species]` Return structural variants by their ID
 * `[/vep/:species/id]` Return structural variants by their ID
 * `[/vep/:species]` Return structural variants by their ID
+* `[/vep/:species/hgvs/]` New plugin option added: DosageSensitivity
+* `[/vep/:species/id/]` New plugin option added: DosageSensitivity
+* `[/vep/:species/region/]` New plugin option added: DosageSensitivity
+* `[/vep]` Added AlphaMissense plugin
+* `[/vep]` Update README URL for dbNSFP 4.5c
+* `[/vep/:species/hgvs/]` New option values allowed for: CADD
+* `[/vep/:species/id/]` New option values allowed for: CADD
+* `[/vep/:species/region/]` New option values allowed for: CADD
+
+## Deprecated endpoints
+* `"GET cafe/genetree/member/id/:id"`
+* `"GET genetree/member/id/:id"`
+* `"GET homology/id/:id"`
 
 # 15.7 - 2023-10
 ## Updated endpoints
