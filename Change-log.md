@@ -2,6 +2,25 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 15.9 - 2024-10
+## Updated endpoints
+* `[/ga4gh/beacon/query]` Update output format
+* `[overlap/translation/:id]` Use protein feature description if no InterPro xref exists
+* `[/vep]` Add VEP plugins REVEL and ClinPred
+* `[/vep]` Add LOEUF plugin to VEP REST
+* `[/vep]` Update dbNSFP data to 4.7c
+* `[/vep/]` and `[variation/]` endpoints have additional gencode_primary flag
+
+## Deprecated endpoints
+* `"GET regulatory/species/:species/id/:id:"` removed
+* `"GET regulatory/species/:species/epigenome:"` removed
+* `"GET regulatory/species/:species/microarray/:microarray/vendor/:vendor:"` removed
+* `"GET regulatory/species/:species/microarray:"` removed
+* `"GET regulatory/species/:species/microarray/:microarray/probe/:probe:`" removed
+* `"GET regulatory/species/:species/microarray/:microarray/probe_set/:probe_set:"` removed
+* `"GET overlap/region/:species/:region:"` updated (other_regulatory and array_probe removed as possible feature types)
+* `"GET overlap/id/:id:"` update (other_regulatory and array_probe removed as possible feature types)
+
 # 15.8 - 2024-05
 ## Updated endpoints
 * `[/variation/:species/id]` Return structural variants by their ID
