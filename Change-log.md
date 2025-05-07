@@ -2,6 +2,17 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 15.10 - 2025-05
+## Updated endpoints
+* `[/vep]` Add Paralogues plugin
+* `[/vep]` Update dbNSFP data to 4.9c
+* `[/ga4gh/beacon/query]` Beacon does not return DisGeNET scores anymore
+* `[/ga4gh/beacon/query]` Beacon does not return Mastermind scores anymore
+
+## Deprecated endpoints
+* `[/vep]` DisGeNET plugin is deprecated
+* `[/vep]` Mastermind plugin is deprecated
+
 # 15.9 - 2024-10
 ## Updated endpoints
 * `[/ga4gh/beacon/query]` Update output format
