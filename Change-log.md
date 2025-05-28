@@ -2,12 +2,6 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
-# 15.11 - 2025-05
-## Updated endpoints
-* `[/genetree/id/:id]` Update to format modes `nh_format`, dropping the unsupported `njtree` mode, and adding new modes `genome_gene_stable_id` and `genome_product_stable_id` alongside the existing `gene_stable_id`
-* `[/genetree/member/id/:species/:id]` Update to format modes `nh_format`, dropping the unsupported `njtree` mode, and adding new modes `genome_gene_stable_id` and `genome_product_stable_id` alongside the existing `gene_stable_id`
-* `[/genetree/member/symbol/:species/:symbol]` Update to format modes `nh_format`, dropping the unsupported `njtree` mode, and adding new modes `genome_gene_stable_id` and `genome_product_stable_id` alongside the existing `gene_stable_id`
-
 # 15.10 - 2025-05
 ## Updated endpoints
 * `[/vep]` Add Paralogues plugin
