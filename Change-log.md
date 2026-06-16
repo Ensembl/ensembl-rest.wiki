@@ -2,6 +2,22 @@
 
 Please note all dates are expressed as [ISO-8601](http://en.wikipedia.org/wiki/ISO_8601).
 
+# 16.0 - 2026-06
+## Updated endpoints
+* `[vep/:species/hgvs/:hgvs_notation]`
+    * GET and POST new parameters: `gnomAD_SV`, `ClinVar_SV`, and `ClinVar_SV_somatic`
+    * Will now return CADD result (if available) if used with parameter `CADD=snv` or `CADD=1`
+* `[vep/:species/id/:id]`
+    * GET and POST new parameters: `gnomAD_SV`, `ClinVar_SV`, and `ClinVar_SV_somatic`
+    * Will now return CADD result (if available) if used with parameter `CADD=snv` or `CADD=1`
+* `[vep/:species/region/:region/:allele]`
+    * GET and POST new parameters: `gnomAD_SV`, `ClinVar_SV`, and `ClinVar_SV_somatic`
+    * Will now return CADD result (if available) if used with parameter `CADD=snv` or `CADD=1`
+* `[/vep/:species/hgvs/]` New plugin option added: `ProtVar`
+* `[/vep/:species/id/]` New plugin option added: `ProtVar`
+* `[/vep/:species/region/]` New plugin option added: `ProtVar`
+* `[/lookup]` Added the ability to look up new `ens_canon_extended` transcript attribute flag
+
 # 15.11 - 2025-09
 ## Updated endpoints
 * `[/genetree/id/:id]` Update to format modes `nh_format`, dropping the unsupported `njtree` mode, and adding new modes `genome_gene_stable_id` and `genome_product_stable_id` alongside the existig `gene_stable_id`
